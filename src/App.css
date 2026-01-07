@@ -1,34 +1,29 @@
+.counter-btn {
+  font-size: 2rem;
+  padding: 20px 40px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.counter-btn:active {
+  background-color: #0056b3;
+}
 .App {
   text-align: center;
-}
+  /* Custom background for the whole app */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
   }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
+  .App {
+    padding: 20px;
+  }
   from {
     transform: rotate(0deg);
   }
